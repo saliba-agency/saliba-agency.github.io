@@ -1,41 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page introuvable · Saliba Agency</title>
-<meta name="claude:search" content="Page d'erreur 404 du site Saliba Agency, avec un lien de retour à l'accueil.">
-<meta name="description" content="Page introuvable">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%232338D8%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2747%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27bold%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%3ES%3C/text%3E%3C/svg%3E">
-<script>try{var t=localStorage.getItem("sa-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
-<header class="top"><div class="wrap bar">
-<a class="logo" href="index.html" aria-label="Saliba Agency, accueil"><i>S</i>Saliba Agency</a>
-<span style="flex:1"></span>
-<button class="icon" id="theme" type="button" aria-label="Changer le thème">☾</button>
-<a class="btn btn-fill" href="index.html">Retour au site</a>
-</div></header>
-<main id="contenu" class="doc"><div class="wrap">
-<h1>Cette page n'existe pas.</h1>
-<p>L'adresse est peut-être incorrecte, ou la page a été déplacée.</p>
-<p style="margin-top:1.4rem"><a class="btn btn-fill" href="index.html" style="color:var(--on-accent)">Retour à l'accueil</a></p>
-</div></main>
-<footer><div class="wrap">
-<a class="logo" href="index.html" style="margin:0"><i>S</i>Saliba Agency</a>
-<nav class="flinks" aria-label="Pied de page"><a href="index.html">Accueil</a><a href="index.html#formules">Formules</a><a href="index.html#contact">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="cgv-saliba-agency.pdf">CGV (PDF)</a></nav>
-<div class="legal"><span>Saliba Agency · entrepreneur individuel</span><span>© <span id="year"></span> Saliba Agency</span></div>
-</div></footer>
-<script>
-(function(){var r=document.documentElement,t=document.getElementById("theme"),y=document.getElementById("year");y.textContent=new Date().getFullYear();
-function d(){var a=r.getAttribute("data-theme");return a?a==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
-function p(){t.textContent=d()?"☀":"☾"}p();
-t.onclick=function(){var n=d()?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("sa-theme",n)}catch(e){}p()}})();
-</script>
-</body></html>
+<main class="container doc" style="text-align:center;padding-top:15vh">
+  <h1>Page introuvable</h1>
+  <p style="margin-inline:auto">Cette page n'existe pas ou a été déplacée.</p>
+  <p style="margin:1.4rem auto"><a class="btn btn-primary" href="/" style="color:#fff">Retour à l'accueil</a></p>
+</main>
+</body>
+</html>
